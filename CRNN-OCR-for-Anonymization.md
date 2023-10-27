@@ -24,7 +24,7 @@ Other utility scripts and modules as needed.
 * BATCH_SIZE: Number of samples processed before the model is updated. Larger batch sizes require more memory but can lead to faster training.
 ### Evaluation Configurations:
 * MODEL_PATH_FOR_EVAL: Path to the trained model to be evaluated. Update this after training your model.
-* Miscellaneous Configurations:
+### Miscellaneous Configurations:
 * SEED: Random seed for reproducibility. Keeping this constant ensures that experiments are repeatable.
 * USE_GPU: Set to True to utilize GPU acceleration if available. Ensure you have the necessary CUDA libraries installed.
 
